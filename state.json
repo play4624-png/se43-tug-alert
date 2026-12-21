@@ -216,7 +216,7 @@
         "Work": "DE",
         "B": "-",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "구18"
       },
       "GALAXY SAMBU|2026/12/21 16:00|LGV|PS-3|#1": {
         "선박명": "GALAXY SAMBU",
@@ -1028,7 +1028,6 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "d68841793a69ef8e5f10df1627b3370c006cf274d25ffee0bdef4ac08ff44cb1": 1797832534.659886,
     "7cf97241bcd70a51ddacd35415a48f44784ce95d85aff3fafe220027a171b614": 1797832852.40844
   },
   "telegram_offset": 610624295
