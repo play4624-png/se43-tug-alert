@@ -940,6 +940,18 @@
         "B/T": "N",
         "배정예선": ""
       },
+      "SUPERNOVA|2026/12/24 12:00|WAK-2|KYP-5|#1": {
+        "선박명": "SUPERNOVA",
+        "총톤수": "2,986",
+        "흘수": "0",
+        "요청일시": "2026/12/24 12:00",
+        "시작점": "WAK-2",
+        "종료점": "KYP-5",
+        "Work": "BE",
+        "B": "S",
+        "B/T": "N",
+        "배정예선": ""
+      },
       "GOLDEN GRACE HANA|2026/12/24 12:30|WA-A|JH-3|#1": {
         "선박명": "GOLDEN GRACE HANA",
         "총톤수": "2,997",
@@ -1243,8 +1255,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "0869a46c7e67cea8b38e42b277e57877f9e332d0bc4d7e59bbf8d5a79ad7f1a6": 1798011936.109391
-  },
+  "recent_alerts": {},
   "telegram_offset": 610624301
 }
