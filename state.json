@@ -710,7 +710,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서43,광45"
       },
       "ASIA GAS|2026/12/26 07:30|WA-W|PCH-1|#1": {
         "선박명": "ASIA GAS",
@@ -1220,7 +1220,8 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "506fece6f8147945de9fffd6ba7b5945d9ab5764f26d975357ca7675f8055432": 1798185655.130924
+    "506fece6f8147945de9fffd6ba7b5945d9ab5764f26d975357ca7675f8055432": 1798185655.130924,
+    "5b07053c2bcd2eaa70db94366fbe99370ca342dc4e9ccc8d87024e8a55b7b97e": 1798185927.632464
   },
   "telegram_offset": 610624301
 }
