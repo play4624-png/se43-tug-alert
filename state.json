@@ -192,7 +192,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "강29"
+        "배정예선": "서43,강29"
       },
       "TY JOY|2026/12/29 08:30|PS-3|YSW|#1": {
         "선박명": "TY JOY",
@@ -847,6 +847,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "bdd90a75c2bc20288c1b003da51fc4db9fab158fef119a83a6c8c70b5ed60641": 1798499736.566096
+  },
   "telegram_offset": 610624301
 }
