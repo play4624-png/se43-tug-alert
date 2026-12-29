@@ -72,7 +72,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "구38"
+        "배정예선": "서43,구38"
       },
       "KEOJE ESION|2026/12/30 02:30|WA-B|GSP-4|#1": {
         "선박명": "KEOJE ESION",
@@ -1063,6 +1063,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "43554d0cf998b4d5f07ec623c09fd86f803466fabbb89ee9c7e2833259f9df82": 1798565749.295437
+  },
   "telegram_offset": 610624301
 }
