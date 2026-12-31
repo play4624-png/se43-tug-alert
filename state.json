@@ -1291,8 +1291,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "291cb7cec362f42fa89faa7a1d6f33f274b6d91ca5afacba82e905826b6a4aad": 1798685730.809552
-  },
+  "recent_alerts": {},
   "telegram_offset": 610624301
 }
