@@ -480,7 +480,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": ""
+        "배정예선": "서43,구38"
       },
       "EXCELLENCE|2026/12/31 18:00|YGL|PS-3|#1": {
         "선박명": "EXCELLENCE",
@@ -516,7 +516,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": ""
+        "배정예선": "광45"
       },
       "PAN COSMOS|2026/12/31 19:00|KYM-5|PS-2|#1": {
         "선박명": "PAN COSMOS",
@@ -1255,6 +1255,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "960beea61ff43ce7c4e403a3fe75f46111fff8d42207036478afb11bc5175b0c": 1798694137.081727
+  },
   "telegram_offset": 610624301
 }
