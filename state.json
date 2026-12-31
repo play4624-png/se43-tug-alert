@@ -216,7 +216,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "광26"
+        "배정예선": "서43"
       },
       "SAKURA FORTUNE|2026/12/31 22:00|KYP-1|PS-3|#1": {
         "선박명": "SAKURA FORTUNE",
@@ -229,6 +229,18 @@
         "B": "P",
         "B/T": "N",
         "배정예선": "광45,중45"
+      },
+      "CGO NURIBARAM|2026/12/31 22:00|YOD|YOD|#1": {
+        "선박명": "CGO NURIBARAM",
+        "총톤수": "13,272",
+        "흘수": "5.0",
+        "요청일시": "2026/12/31 22:00",
+        "시작점": "YOD",
+        "종료점": "YOD",
+        "Work": "WAT",
+        "B": "-",
+        "B/T": "N",
+        "배정예선": ""
       },
       "EASLINE KWANGYANG|2026/12/31 22:30|CTN-12|PS-3|#1": {
         "선박명": "EASLINE KWANGYANG",
@@ -1087,6 +1099,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "7c14ae309d7eaf45d423dbf5953f709a753fb14c91c69b49b50b9727fac43413": 1798717838.693763
+  },
   "telegram_offset": 610624301
 }
