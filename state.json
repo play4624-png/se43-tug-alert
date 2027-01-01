@@ -394,9 +394,9 @@
         "시작점": "PS-3",
         "종료점": "KYM-6",
         "Work": "BE",
-        "B": "P",
+        "B": "S",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서43,강36"
       }
     },
     "20270102": {
@@ -1195,6 +1195,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "2a05e82ec323ebe80a8b0f6b791d468c6626c358dac6fa5ad8baee4d25374981": 1798797324.86801
+  },
   "telegram_offset": 610624301
 }
