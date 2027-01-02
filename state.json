@@ -348,7 +348,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "N",
-        "배정예선": "서43,마36"
+        "배정예선": "서43,구36"
       },
       "DONGJIN CONFIDENT|2027/01/02 14:00|CTN-14|PS-3|#1": {
         "선박명": "DONGJIN CONFIDENT",
@@ -1075,6 +1075,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "3b3af02945b8fe425ad7190cabb0d975189dc889186c623dadc73718f1607f2e": 1798861833.516328
+  },
   "telegram_offset": 610624301
 }
